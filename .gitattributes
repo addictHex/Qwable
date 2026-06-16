@@ -49,3 +49,4 @@ Qwable-9B-Claude-Fable-5.i1-IQ1_M.gguf filter=lfs diff=lfs merge=lfs -text
 Qwable-9B-Claude-Fable-5.i1-Q3_K_S.gguf filter=lfs diff=lfs merge=lfs -text
 Qwable-9B-Claude-Fable-5.i1-IQ2_XXS.gguf filter=lfs diff=lfs merge=lfs -text
 Qwable-9B-Claude-Fable-5.i1-Q3_K_L.gguf filter=lfs diff=lfs merge=lfs -text
+Qwable-9B-Claude-Fable-5.i1-IQ2_XS.gguf filter=lfs diff=lfs merge=lfs -text
